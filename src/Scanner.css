@@ -1,0 +1,42 @@
+/* Make scanner responsive and centered */
+.scanner {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    overflow-y: scroll;
+}
+
+
+/* Style for product text box */
+.productText {
+    background-color: #1C8A84;
+    color: white;
+    margin: 15px auto;
+    width: 75%;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Centered button styling */
+.scanButton {
+    background-color: #1C8A84;
+    color: white;
+    padding: 10px 20px;
+    margin: 0 auto;
+    display: block;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.confirmButton {
+    background-color: white;
+    color: #1C8A84;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 3px;
+  }
